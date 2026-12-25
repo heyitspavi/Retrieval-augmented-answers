@@ -1,0 +1,14 @@
+RAG PROJECT SAMPLE NOTES
+
+Retrieval-Augmented Generation combines information retrieval with answer generation.
+A document question answering system first extracts text from documents.
+The extracted text is divided into smaller overlapping chunks.
+Each chunk is converted into an embedding, which is a numerical representation of its meaning.
+When a user asks a question, the question is also converted into an embedding.
+The system compares the question embedding with document chunk embeddings using cosine similarity.
+The most relevant passages are retrieved and shown as evidence for the answer.
+If no relevant passage is found, the system should say that the information is not available in the uploaded documents.
+
+The main stages of a RAG system are document loading, text extraction, chunking, embedding, retrieval, and answer presentation.
+Chunk overlap helps preserve context between neighboring chunks.
+Source citations help users verify where an answer came from.
